@@ -233,7 +233,7 @@ CD8_Exhaustion_Project/
 │   └── figures/
 └── documentation/
     ├── implementation_plan.md
-    ├── AI_chat_history.md
+    ├── AI_chat_history.pdf
     └── sessionInfo.txt
 ```
 
@@ -286,7 +286,7 @@ Implementation should be reviewed step by step by the student, who will understa
 - [Miller et al. (2019)](https://doi.org/10.1038/s41590-019-0312-6).
 - [GSE242051 GEO record](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE242051) and uploaded series matrix/expression file.
 - [GSE242051 associated publication](https://pubmed.ncbi.nlm.nih.gov/38451819/).
-- AI-assisted analytical decision discussion (to be retained in `documentation/AI_chat_history.md`).
+- AI-assisted analytical decision discussion (to be retained in `documentation/AI_chat_history.pdf`).
 
 **Approval checkpoint:** All eleven methodological decisions were accepted during discussion. The student reviewed and explicitly approved this consolidated plan on December 9, 2026, and authorized proceeding with GitHub and CoCalc setup one step at a time. Any unresolved implementation settings requiring a methodological choice will be discussed with the student rather than decided retrospectively from the results.
 
