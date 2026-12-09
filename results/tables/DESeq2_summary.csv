@@ -1,0 +1,9 @@
+"comparison","genes","all_zero","invalid_effect","missing_pvalue","missing_padj","significant","prioritized_up","prioritized_down","residual_df"
+"C1",10458,0,0,0,0,759,222,255,1
+"C2",13628,0,0,0,1850,684,132,468,1
+"C3",10458,4,4,4,1220,75,13,11,2
+"C4",10458,3,3,3,6489,22,2,6,2
+"C5",13628,0,0,0,0,2,1,1,2
+"C6",13628,0,0,0,2642,68,19,13,2
+"C1_unpaired",10458,0,0,0,0,954,260,326,2
+"C2_unpaired",13628,0,0,0,793,1298,210,534,2

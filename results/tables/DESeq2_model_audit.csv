@@ -1,0 +1,33 @@
+"comparison","sample_id","biological_replicate","group","numerator","denominator","design","size_factor","residual_df"
+"C1","Tumor_C1_tet_Slam","C1","Progenitor","Terminal","Progenitor","~biological_replicate + cell_state",0.934996218969814,1
+"C1","Tumor_C2_tet_Slam","C2","Progenitor","Terminal","Progenitor","~biological_replicate + cell_state",1.07453756335644,1
+"C1","Tumor_C1_tet_Tim3","C1","Terminal","Terminal","Progenitor","~biological_replicate + cell_state",1.03480097214417,1
+"C1","Tumor_C2_tet_Tim3","C2","Terminal","Terminal","Progenitor","~biological_replicate + cell_state",0.971691162962858,1
+"C2","WT_PD1pos_1","WT1","Progenitor","Terminal","Progenitor","~biological_replicate + cell_state",0.965372932631182,1
+"C2","WT_PD1pos_2","WT2","Progenitor","Terminal","Progenitor","~biological_replicate + cell_state",0.66625094938641,1
+"C2","WT_Tim3posPD1pos_1","WT1","Terminal","Terminal","Progenitor","~biological_replicate + cell_state",0.813862004897514,1
+"C2","WT_Tim3posPD1pos_2","WT2","Terminal","Terminal","Progenitor","~biological_replicate + cell_state",1.94273848390289,1
+"C3","Tumor_C1_tet_Slam","C1","Control","Anti_PD1","Control","~treatment",0.926854306354313,2
+"C3","Tumor_C2_tet_Slam","C2","Control","Anti_PD1","Control","~treatment",1.06148046971273,2
+"C3","Tumor_P1_tet_Slam","P1","Anti_PD1","Anti_PD1","Control","~treatment",1.1157435083731,2
+"C3","Tumor_P2_tet_Slam","P2","Anti_PD1","Anti_PD1","Control","~treatment",0.927155736625034,2
+"C4","Tumor_C1_tet_Tim3","C1","Control","Anti_PD1","Control","~treatment",0.988883894911064,2
+"C4","Tumor_C2_tet_Tim3","C2","Control","Anti_PD1","Control","~treatment",0.920230363178146,2
+"C4","Tumor_P1_tet_Tim3","P1","Anti_PD1","Anti_PD1","Control","~treatment",1.13215504448817,2
+"C4","Tumor_P2_tet_Tim3","P2","Anti_PD1","Anti_PD1","Control","~treatment",0.985942925040672,2
+"C5","WT_PD1pos_1","WT1","WT","DKO","WT","~genotype",1.63083844531649,2
+"C5","WT_PD1pos_2","WT2","WT","DKO","WT","~genotype",1.11670578986505,2
+"C5","DKO_PD1pos_1","DKO1","DKO","DKO","WT","~genotype",1.27686485808994,2
+"C5","DKO_PD1pos_2","DKO2","DKO","DKO","WT","~genotype",0.43894383741106,2
+"C6","WT_Tim3posPD1pos_1","WT1","WT","DKO","WT","~genotype",0.836584271447017,2
+"C6","WT_Tim3posPD1pos_2","WT2","WT","DKO","WT","~genotype",2.02444901796938,2
+"C6","DKO_Tim3posPD1pos_1","DKO1","DKO","DKO","WT","~genotype",0.768386050659874,2
+"C6","DKO_Tim3posPD1pos_2","DKO2","DKO","DKO","WT","~genotype",0.775078898021727,2
+"C1_unpaired","Tumor_C1_tet_Slam","C1","Progenitor","Terminal","Progenitor","~cell_state",0.934996218969814,2
+"C1_unpaired","Tumor_C2_tet_Slam","C2","Progenitor","Terminal","Progenitor","~cell_state",1.07453756335644,2
+"C1_unpaired","Tumor_C1_tet_Tim3","C1","Terminal","Terminal","Progenitor","~cell_state",1.03480097214417,2
+"C1_unpaired","Tumor_C2_tet_Tim3","C2","Terminal","Terminal","Progenitor","~cell_state",0.971691162962858,2
+"C2_unpaired","WT_PD1pos_1","WT1","Progenitor","Terminal","Progenitor","~cell_state",0.965372932631182,2
+"C2_unpaired","WT_PD1pos_2","WT2","Progenitor","Terminal","Progenitor","~cell_state",0.66625094938641,2
+"C2_unpaired","WT_Tim3posPD1pos_1","WT1","Terminal","Terminal","Progenitor","~cell_state",0.813862004897514,2
+"C2_unpaired","WT_Tim3posPD1pos_2","WT2","Terminal","Terminal","Progenitor","~cell_state",1.94273848390289,2

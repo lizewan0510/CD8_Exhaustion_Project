@@ -1,0 +1,3 @@
+"scope","matched","eligible","nonzero_pairs","zero_effect_pairs","same_direction","opposite_direction","same_direction_pct","same_direction_pct_all_eligible","spearman_rho","level1","level2"
+"all_matches",9760,9760,9760,0,5905,3855,60.5020491803279,60.5020491803279,0.288185467469001,48,57
+"exact_only",9068,9068,9068,0,5497,3571,60.6197617997353,60.6197617997353,0.292574563106613,48,55

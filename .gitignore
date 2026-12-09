@@ -53,3 +53,10 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# CoCalc terminal and history files
+*.term
+*.sage-history
+
+# Optional MSigDB downloaded cache
+metadata/*.gmt

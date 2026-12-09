@@ -1,0 +1,2 @@
+"release","collection","source","gmt","md5","fgsea_version","ranking","minSize","maxSize","eps","scoreType","seed_rule","workers","fdr"
+"2025.1.Mm","MH","https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2025.1.Mm/mh.all.v2025.1.Mm.symbols.gmt","mh.all.v2025.1.Mm.symbols.gmt","3541398802f8487e95abd777c7114a46","1.36.2","signed Wald statistic; exact symbols",15,500,1e-10,"std","5350 + comparison index",1,"BH within each comparison"

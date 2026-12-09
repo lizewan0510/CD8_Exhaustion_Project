@@ -1,0 +1,9 @@
+"sample_id","condition","cell_state","biological_replicate","pairing_status","raw_library_size","detected_genes","filtered_library_size","filtered_detected_genes","size_factor"
+"WT_PD1pos_1","WT","Progenitor","WT1","inferred",7828156,19501,7810280,13618,1.27733665423691
+"WT_PD1pos_2","WT","Progenitor","WT2","inferred",4801738,18574,4789692,13612,0.883469302608494
+"WT_Tim3posPD1pos_1","WT","Terminal","WT1","inferred",5489394,18983,5475412,13625,1.0752250417351
+"WT_Tim3posPD1pos_2","WT","Terminal","WT2","inferred",13418762,20780,13386452,13628,2.57437348308962
+"DKO_PD1pos_1","DKO","Progenitor","DKO1","inferred",5519221,18946,5505301,13618,1.01160382229564
+"DKO_PD1pos_2","DKO","Progenitor","DKO2","inferred",1944999,16236,1940439,13399,0.344003624565771
+"DKO_Tim3posPD1pos_1","DKO","Terminal","DKO1","inferred",5256474,18581,5244160,13608,0.980537596891135
+"DKO_Tim3posPD1pos_2","DKO","Terminal","DKO2","inferred",5609692,18916,5595952,13621,0.985246775258712

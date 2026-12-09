@@ -1,0 +1,9 @@
+"comparison","reference","intervention","cell_state","scope","matched","eligible","non_estimable","nonzero_pairs","zero_effect_pairs","spearman_rho","reference_signature_total","reference_signature_matched","reference_signature_unmatched","reference_signature_non_estimable","reversal_denominator","reversal_nonzero_denominator","reversed","same_direction","zero_effect","reversal_pct","reversal_pct_nonzero"
+"C3","C2","Anti_PD1","Progenitor","all_matches",9760,9760,0,9760,0,-0.027997948160274,600,315,285,0,315,315,128,187,0,40.6349206349206,40.6349206349206
+"C3","C2","Anti_PD1","Progenitor","exact_only",9068,9068,0,9068,0,-0.0269021216956399,600,298,302,0,298,298,124,174,0,41.6107382550336,41.6107382550336
+"C4","C2","Anti_PD1","Terminal","all_matches",9760,9759,1,9759,0,0.0328735096882921,600,315,285,0,315,315,125,190,0,39.6825396825397,39.6825396825397
+"C4","C2","Anti_PD1","Terminal","exact_only",9068,9067,1,9067,0,0.0360583753556853,600,298,302,0,298,298,117,181,0,39.261744966443,39.261744966443
+"C5","C1","DKO","Progenitor","all_matches",9760,9760,0,9760,0,0.0165675451284491,477,422,55,0,422,422,208,214,0,49.2890995260664,49.2890995260664
+"C5","C1","DKO","Progenitor","exact_only",9068,9068,0,9068,0,0.0162767199998299,477,412,65,0,412,412,205,207,0,49.7572815533981,49.7572815533981
+"C6","C1","DKO","Terminal","all_matches",9760,9760,0,9760,0,0.0934518224042414,477,422,55,0,422,422,178,244,0,42.1800947867299,42.1800947867299
+"C6","C1","DKO","Terminal","exact_only",9068,9068,0,9068,0,0.0944053336146566,477,412,65,0,412,412,173,239,0,41.9902912621359,41.9902912621359

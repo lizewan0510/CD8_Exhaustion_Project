@@ -1,0 +1,5 @@
+"sample_id","(Intercept)","genotypeDKO"
+"WT_PD1pos_1",1,0
+"WT_PD1pos_2",1,0
+"DKO_PD1pos_1",1,1
+"DKO_PD1pos_2",1,1

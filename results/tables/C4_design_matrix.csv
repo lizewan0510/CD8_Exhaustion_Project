@@ -1,0 +1,5 @@
+"sample_id","(Intercept)","treatmentAnti_PD1"
+"Tumor_C1_tet_Tim3",1,0
+"Tumor_C2_tet_Tim3",1,0
+"Tumor_P1_tet_Tim3",1,1
+"Tumor_P2_tet_Tim3",1,1

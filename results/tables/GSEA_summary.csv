@@ -1,0 +1,7 @@
+"comparison","ranked_genes","nonfinite_stats","zero_stats","tied_entries","hallmark_sets","eligible_sets","estimated_sets","significant_sets","positive_NES_significant","negative_NES_significant"
+"C1",10458,0,0,41,50,48,48,14,11,3
+"C2",13628,0,0,72,50,49,49,26,26,0
+"C3",10454,4,0,51,50,48,48,24,12,12
+"C4",10455,3,0,76,50,48,48,33,19,14
+"C5",13628,0,0,254,50,49,49,24,23,1
+"C6",13628,0,0,83,50,49,49,6,6,0

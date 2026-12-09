@@ -1,0 +1,9 @@
+"sample_id","condition","cell_state","biological_replicate","pairing_status","raw_library_size","detected_genes","filtered_library_size","filtered_detected_genes","size_factor"
+"Tumor_C1_tet_Slam","Control","Progenitor","C1","inferred",2613220,14201,2602784,10427,0.913286378542984
+"Tumor_C2_tet_Slam","Control","Progenitor","C2","inferred",2907296,14507,2895743,10433,1.04684925201313
+"Tumor_C1_tet_Tim3","Control","Terminal","C1","inferred",3133956,15091,3124619,10434,1.0101975017602
+"Tumor_C2_tet_Tim3","Control","Terminal","C2","inferred",2845329,14220,2837296,10425,0.943562597165043
+"Tumor_P1_tet_Slam","Anti_PD1","Progenitor","P1","inferred",3156373,14900,3143516,10439,1.09426824078264
+"Tumor_P2_tet_Slam","Anti_PD1","Progenitor","P2","inferred",2627362,14432,2616794,10425,0.91361371207306
+"Tumor_P1_tet_Tim3","Anti_PD1","Terminal","P1","inferred",3635674,13949,3626102,10418,1.14929189749033
+"Tumor_P2_tet_Tim3","Anti_PD1","Terminal","P2","inferred",3226556,14718,3217606,10421,0.993266380740796

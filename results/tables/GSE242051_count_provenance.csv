@@ -1,0 +1,9 @@
+"sample_id","valid_gene_count_sum","maximum_valid_gene_count"
+"WT_PD1pos_1",7828156,178744
+"WT_PD1pos_2",4801738,59918
+"DKO_PD1pos_1",5519221,77199
+"DKO_PD1pos_2",1944999,35071
+"WT_Tim3posPD1pos_1",5489394,181011
+"WT_Tim3posPD1pos_2",13418762,507252
+"DKO_Tim3posPD1pos_1",5256474,208376
+"DKO_Tim3posPD1pos_2",5609692,236574

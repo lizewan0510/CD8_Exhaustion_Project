@@ -1,0 +1,5 @@
+"sample_id","(Intercept)","biological_replicateC2","cell_stateTerminal"
+"Tumor_C1_tet_Slam",1,0,0
+"Tumor_C2_tet_Slam",1,1,0
+"Tumor_C1_tet_Tim3",1,0,1
+"Tumor_C2_tet_Tim3",1,1,1
