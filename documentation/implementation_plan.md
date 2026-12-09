@@ -4,7 +4,7 @@
 **Student:** Zewan Li  
 **Project:** Comparative Transcriptomic Analysis of CD8+ T-Cell Exhaustion and Its Modulation by PD-1 Blockade and NR4a1/2 Deletion in the Tumor Microenvironment  
 **Date:** December 9, 2026  
-**Status:** Approved by the student on December 9, 2026; all eleven analytical decisions confirmed. Repository setup and preprocessing completed in CoCalc, as confirmed by the student on December 9, 2026. QC, differential expression, cross-dataset analysis and intervention results reviewed and approved by the student; optional GSEA completed successfully in CoCalc and reviewed; final visualization regenerated and approved by the student; clean-clone test and AI chat-history organization pending.
+**Status:** Approved by the student on December 9, 2026; all eleven analytical decisions confirmed. Repository setup and preprocessing completed in CoCalc, as confirmed by the student on December 9, 2026. QC, differential expression, cross-dataset analysis and intervention results reviewed and approved by the student; optional GSEA completed successfully in CoCalc and reviewed; final visualization regenerated and approved by the student; full clean-clone reproduction passed on December 9, 2026 (student-reported; 8/8 key CSV comparisons matched byte-for-byte); reproducibility verification accepted by the student. Optional GSEA failure and skip handling are implemented but not independently execution-tested. AI chat-history organization remains pending.
 
 ## 1. Research question and hypothesis
 
@@ -233,7 +233,7 @@ CD8_Exhaustion_Project/
 │   └── figures/
 └── documentation/
     ├── implementation_plan.md
-    ├── AI_chat_history.pdf
+    ├── AI_chat_history.md
     └── sessionInfo.txt
 ```
 
@@ -276,7 +276,7 @@ Implementation should be reviewed step by step by the student, who will understa
 | Intervention comparability | No head-to-head therapeutic efficacy comparison or formal interaction test is planned. |
 | Gene mapping and effect estimates | Stage 04 matching was approved; unshrunk DESeq2 estimates are retained. Stage 05 zero-effect denominator rule is approved. Reference signature coverage differs between interventions (52.50% versus 88.47%), limiting direct comparisons. |
 | GSEA details | Optional; fgsea is reported installed in CoCalc. Pinned GMT retrieval and all six GSEA comparisons completed in CoCalc, as reported by the student; uploaded result tables independently reviewed. |
-| Execution | CoCalc preprocessing, QC, DESeq2, cross-dataset and intervention results were reviewed and approved by the student. Optional GSEA completed successfully. Final figure generation and student approval are complete; fresh-clone reproduction remains pending. |
+| Execution | CoCalc preprocessing, QC, DESeq2, cross-dataset and intervention results were reviewed and approved by the student. Optional GSEA completed successfully. Final figure generation and student approval are complete; full fresh-clone reproduction passed with all seven stages successful, Figure 1 including Panel D, and eight key CSVs matching byte-for-byte, as reported by the student. Optional failure and skip branches remain execution-unverified. |
 | Course guidance | This plan follows the available BIOM/CIS/MTR 5350 final project specifications and the eleven student-approved decisions. The student reports that the instructor clarified that Modules 39 and 40 provide guidance for the final project and that reproducing their specific exercises is not required. The module materials themselves were not reviewed. |
 
 ## 13. Source records and approval
@@ -286,7 +286,7 @@ Implementation should be reviewed step by step by the student, who will understa
 - [Miller et al. (2019)](https://doi.org/10.1038/s41590-019-0312-6).
 - [GSE242051 GEO record](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE242051) and uploaded series matrix/expression file.
 - [GSE242051 associated publication](https://pubmed.ncbi.nlm.nih.gov/38451819/).
-- AI-assisted analytical decision discussion (to be retained in `documentation/AI_chat_history.pdf`).
+- AI-assisted analytical decision discussion (to be retained in `documentation/AI_chat_history.md`).
 
 **Approval checkpoint:** All eleven methodological decisions were accepted during discussion. The student reviewed and explicitly approved this consolidated plan on December 9, 2026, and authorized proceeding with GitHub and CoCalc setup one step at a time. Any unresolved implementation settings requiring a methodological choice will be discussed with the student rather than decided retrospectively from the results.
 
@@ -294,7 +294,7 @@ Implementation should be reviewed step by step by the student, who will understa
 
 The student reported successful GSEA execution and a rerun with identical significant pathway counts. All 300 pathway–comparison records were independently reviewed: 291 size-eligible records were estimated, nine were size-excluded, and 127 were significant at within-comparison FDR < 0.05 (C1–C6: 14, 26, 24, 33, 24, 6). The student reported 18 warnings involving tied Wald statistics (0.20–0.95% as reported by fgsea), potentially overestimated P-values with unavailable log2err, and the P-value estimation floor. The tables contain 26 estimated records with P = 1e-10 and missing log2err. Retain the original signed Wald statistics and eps = 1e-10 as requested. Tied ranks may affect enrichment, and numerical precision below the floor is unresolved; repeated significant counts do not establish robustness to different rankings. GSEA is exploratory and does not directly measure pathway activity.
 
-Stage 07 display-only settings (student requested reproducible selection; display rules approved by the student): Panel A shows all eligible matched genes. Panel B shows up to three genes per Level 1/2 and baseline effect direction, ranked by the smaller absolute log2FC across C1/C2, then alphabetical gene name. Panel C displays independent-reference rho on a full -1 to +1 scale, reversal numerator/denominator and reference coverage. Panel D shows up to ten Hallmark sets ranked by number of significant contrasts, then maximum absolute significant NES, then alphabetical pathway name. All six NES values are shown, including nonsignificant results; missing values are not replaced by zero. Heatmaps use symmetric diverging scales and mark within-contrast FDR < 0.05. Figure dimensions are 7 x 6.4 inches, exported as PDF and 300 dpi PNG. These are display choices only; no statistical thresholds or original outputs are altered. Panel D is conditional on successful GSEA status and valid output. Selection tables and caption are exported. Stage 07 was successfully executed and the revised figure was approved in CoCalc. Fresh-clone reproduction remains pending.
+Stage 07 display-only settings (student requested reproducible selection; display rules approved by the student): Panel A shows all eligible matched genes. Panel B shows up to three genes per Level 1/2 and baseline effect direction, ranked by the smaller absolute log2FC across C1/C2, then alphabetical gene name. Panel C displays independent-reference rho on a full -1 to +1 scale, reversal numerator/denominator and reference coverage. Panel D shows up to ten Hallmark sets ranked by number of significant contrasts, then maximum absolute significant NES, then alphabetical pathway name. All six NES values are shown, including nonsignificant results; missing values are not replaced by zero. Heatmaps use symmetric diverging scales and mark within-contrast FDR < 0.05. Figure dimensions are 7 x 6.4 inches, exported as PDF and 300 dpi PNG. These are display choices only; no statistical thresholds or original outputs are altered. Panel D is conditional on successful GSEA status and valid output. Selection tables and caption are exported. Stage 07 was successfully executed and the revised figure was approved in CoCalc. Full fresh-clone reproduction subsequently passed, as documented in Section 15.
 
 
 ## 15. Final visualization approval and reproducibility handoff
@@ -303,4 +303,27 @@ On December 9, 2026, the student approved the final scientific content, selectio
 
 The reproducibility entry point `run_all.R` executes Stages 01–07 in separate R subprocesses from the repository root, validates mandatory dependencies and input filenames, records stage statuses in `results/tables/pipeline_status.csv`, and records session and package versions in `documentation/sessionInfo.txt`. It clears stale optional outputs before execution; an unsuccessful Stage 06 is recorded rather than blocking Stage 07. Stage 07 uses its existing status check to omit Panel D when GSEA is unavailable. `RUN_GSEA=false` explicitly skips the optional stage. These are orchestration choices, not changes to the analytical models. The README documents input sources, paths, package dependencies, expected outputs and clean-clone verification.
 
-All seven analytical stages have been executed individually in CoCalc and their results approved by the student. The new entry point has been statically reviewed but has not yet been executed in CoCalc. The actual AI chat history must still be organized and included, and a clean-clone run must be verified before the final report is written. Final package versions and reproducibility status will be recorded from that run; no end-to-end success is claimed at this checkpoint.
+### Completed clean-clone verification — December 9, 2026
+
+The student reported successful execution of `run_all.R` from a fresh GitHub clone in CoCalc. All seven stages reported success, and Figure 1 was regenerated with Panel D included. The student performed byte-for-byte comparisons of eight key CSV files against the original analytical outputs.
+
+| Output category | Comparison result |
+|---|---|
+| Preprocessing | MATCH |
+| Input checksums | MATCH |
+| DESeq2 | MATCH |
+| Cross-dataset analysis | MATCH |
+| Intervention analysis | MATCH |
+| GSEA | MATCH |
+| Gene selection | MATCH |
+| Pathway selection | MATCH |
+
+All eight comparisons passed (8/8). This supports computational reproducibility of the checked outputs in the tested CoCalc environment. The verification record reflects the student's actual reported tests; raw execution logs and exact filenames for all eight comparisons were not supplied for independent inspection. No byte-for-byte identity is claimed for the figure or for unchecked files. Environment and package versions are recorded by the runner; dependencies are not pinned in a lockfile, so reproduction across different environments is not established.
+
+### Optional GSEA failure and skip handling
+
+Failure handling and the `RUN_GSEA=false` skip branch are implemented in the existing pipeline. They are intended to record the optional-stage status, avoid stale optional results and allow Stage 07 to generate the core Panels A–C. Neither deliberate failure handling nor explicit skip handling was independently execution-tested. Successful GSEA execution during the full clean-clone test does not verify these alternative branches.
+
+The student reviewed the final project specifications and confirmed that separate optional GSEA failure and skip tests are not explicitly required for grading. On December 9, 2026, the student accepted the successful full clean-clone test and eight matching CSV comparisons as sufficient reproducibility verification for this project. No additional testing is claimed or required by the agreed project workflow.
+
+**Final reproducibility status:** Full pipeline reproduction verified by the student and accepted. Optional failure and skip paths implemented but execution-unverified. All eleven approved analytical decisions, statistical methods, thresholds, input data and analytical scripts remain unchanged. The actual AI prompt/chat history still needs to be organized and included before final submission; this document does not substitute for that history.
